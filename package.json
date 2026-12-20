@@ -23,7 +23,7 @@
     "express-router"
   ],
   "author": "AsheTM <contact@ashetm.com>",
-  "license": "ISC",
+  "license": "MIT",
   "engines": {
     "node": ">=18"
   },

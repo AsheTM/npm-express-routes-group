@@ -196,4 +196,4 @@ Inspired by [express-group-routes](https://www.npmjs.com/package/express-group-r
 
 ## License
 
-[ISC](LICENSE)
+[MIT](LICENSE)
