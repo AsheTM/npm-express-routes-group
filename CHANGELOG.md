@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
+## [2.0.1] - 2026-12-20
+
+### Changed
+
+- License changed from ISC to MIT (#23).
+
 ## [2.0.0] - 2026-10-30
 
 ### Breaking changes
@@ -33,4 +39,5 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 - First releases (1.0.0 to 1.0.4): `app.group()` and `router.group()` with an optional path prefix.
 
+[2.0.1]: https://github.com/AsheTM/npm-express-routes-group/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/AsheTM/npm-express-routes-group/releases/tag/v2.0.0
